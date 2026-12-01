@@ -70,10 +70,10 @@ experience:
     start: 2024-07-01
     end: Present
     summary: |
-      - Designed, implemented and deployed a Databricks Lakehouse for an e-commerce retailer, integrating sales, customer, product, inventory and order data. Implemented Medallion Architecture, CDC-based ingestion, SCD Type 1/2 and incremental processing using PySpark, Delta Lake, Auto Loader and AUTO CDC. Established Unity Catalog governance, data quality validation, pipeline orchestration and CI/CD using GitHub Actions and Databricks Asset Bundles.
-      - Developed and deployed a customer-facing AI support chatbot for an e-commerce business using the OpenAI API and Retrieval-Augmented Generation (RAG). Implemented embedding-based retrieval with a vector database and integrated function calling with order management and internal business systems to retrieve order information and automate customer enquiries.
+      - Designed and deployed a Databricks Lakehouse for an e-commerce retailer, integrating seven source datasets and up to five years of order history. Replaced manual Excel-based consolidation and next-day reporting with daily scheduled data updates. Delivered 5 analytical data marts implementing Medallion Architecture, CDC, SCD Type 1/2 and incremental processing using PySpark, Delta Lake and Auto Loader, with Unity Catalog governance, data quality validation, orchestration and CI/CD.
+      - Developed and deployed a customer-facing AI support chatbot for an e-commerce business using the OpenAI API and Retrieval-Augmented Generation (RAG). Implemented embedding-based retrieval with a vector database to retrieve relevant business information and generate context-aware responses to customer enquiries.
       - Developed a business intelligence and predictive analytics solution for a software company, consolidating sales transactions, customer records, invoices, operational and geographic data using Python, SQL and Excel. Built Power BI dashboards, automated reporting workflows and traditional machine learning models for customer segmentation and repeat-purchase prediction, identifying purchasing patterns and customers likely to make repeat purchases.
-      - Developed a tool-using AI trip-planning agent for a travel business offering holiday packages worldwide. Integrated external geospatial data and travel-guide retrieval through structured tool calling, implementing point-of-interest validation, itinerary refinement and day-specific itinerary regeneration while preserving unchanged days. Added persistent feedback and interactive map visualisations to support itinerary exploration.
+      - Developed a tool-using AI trip-planning agent for a travel business offering holiday packages. Integrated 4 external services: OpenAI, Nominatim, Overpass and Wikivoyage/Wikimedia, with 2 custom function-calling tools for live point-of-interest retrieval and travel-guide retrieval. Implemented structured itinerary generation validating every generated point of interest against retrieved data. Added selective day regeneration, persistent itineraries, execution tracing and feedback-driven POI ranking.
       - Designed and deployed a Django-based records management application for a tourist association, replacing fragmented spreadsheets with a centralised system. Designed the SQL database schema, migrated existing records and implemented CRUD operations, search, filtering, data exports and trend visualisation across membership, historical, event, financial and tourism records.
     button:
       text: View portfolio
@@ -81,8 +81,8 @@ experience:
       icon: hero/arrow-down-tray
   - role: Data Engineer Intern
     org: NXP Semiconductors
-    start: 2023-08-15
-    end: 2024-06-30
+    start: 2024-08-15
+    end: 2025-06-30
     summary: |
       - Designed a monitoring system in Splunk to detect data gaps in an R&D data lake.
       - Developed a Splunk dashboard to provide real-time monitoring and visibility into data streams and alert the responsible team when gaps or inconsistencies were detected.
